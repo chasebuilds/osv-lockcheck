@@ -1,0 +1,36 @@
+[[package]]
+name = "certifi"
+version = "2018.4.16"
+description = ""
+optional = false
+python-versions = "*"
+
+[[package]]
+name = "requests"
+version = "2.19.1"
+description = ""
+optional = false
+python-versions = "*"
+
+[package.dependencies]
+certifi = ">=2017.4.17"
+urllib3 = ">=1.21.1,<1.24"
+
+[[package]]
+name = "PyYAML"
+version = "5.3"
+description = ""
+optional = false
+python-versions = "*"
+
+[[package]]
+name = "urllib3"
+version = "1.23"
+description = ""
+optional = false
+python-versions = "*"
+
+[metadata]
+lock-version = "2.0"
+python-versions = "^3.8"
+content-hash = "0"

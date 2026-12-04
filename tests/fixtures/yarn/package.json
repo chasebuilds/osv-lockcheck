@@ -1,0 +1,1 @@
+{ "name": "demo", "dependencies": { "lodash": "^4.17.0", "@scope/pkg": "~1.0.0" } }

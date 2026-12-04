@@ -1,0 +1,10 @@
+[tool.poetry]
+name = "demo"
+version = "0.1.0"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+requests = "2.19.1"
+
+[tool.poetry.group.dev.dependencies]
+pyyaml = "5.3"

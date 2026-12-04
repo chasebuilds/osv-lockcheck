@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "osv-lockcheck"
+version = "0.1.0"
+description = "Offline-first lockfile vulnerability checker using OSV data, ranked by KEV and EPSS"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "chasebuilds" }]
+dependencies = ["packaging>=23"]
+keywords = ["osv", "vulnerability", "lockfile", "sca", "kev", "epss", "sarif"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.urls]
+Homepage = "https://github.com/chasebuilds/osv-lockcheck"
+
+[project.scripts]
+osv-lockcheck = "osv_lockcheck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+osv_lockcheck = ["report_template.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["B905"]  # zip() lengths are equal by construction here

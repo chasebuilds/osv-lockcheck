@@ -1,0 +1,11 @@
+{
+    "_meta": {"hash": {"sha256": "0"}, "pipfile-spec": 6},
+    "default": {
+        "requests": {"version": "==2.19.1", "hashes": []},
+        "urllib3": {"version": "==1.23", "hashes": []},
+        "gitpkg": {"git": "https://example.com/x.git", "ref": "abc"}
+    },
+    "develop": {
+        "pytest": {"version": "==3.0.0", "hashes": []}
+    }
+}

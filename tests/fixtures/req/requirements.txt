@@ -1,0 +1,13 @@
+# plain requirements, no pip-compile comments
+requests==2.19.1
+Jinja2[i18n]==2.10 ; python_version >= "3"
+urllib3 == 1.24.1  # pinned with spaces
+flask>=1.0
+django~=3.2
+-r other.txt
+--index-url https://pypi.example.com/simple
+numpy==1.*
+mypkg @ https://example.com/mypkg-1.0.tar.gz
+certifi==2018.4.16 \
+    --hash=sha256:aaaa \
+    --hash=sha256:bbbb

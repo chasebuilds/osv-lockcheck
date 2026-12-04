@@ -1,0 +1,13 @@
+# Deliberately old pins for the demo and the OSV agreement check. Do not install.
+requests==2.19.1
+urllib3==1.24.1
+jinja2==2.10
+markupsafe==1.1.0
+pyyaml==5.3
+django==2.2.0
+flask==0.12.2
+werkzeug==0.14.1
+pillow==6.2.0
+cryptography==2.3
+lxml==4.6.2
+setuptools>=40

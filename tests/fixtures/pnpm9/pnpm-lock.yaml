@@ -1,0 +1,43 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      react-dom:
+        specifier: 16.0.0
+        version: 16.0.0(react@16.0.0)
+      react:
+        specifier: 16.0.0
+        version: 16.0.0
+
+packages:
+
+  react-dom@16.0.0:
+    resolution: {integrity: sha512-ddd}
+    peerDependencies:
+      react: ^16.0.0
+
+  react@16.0.0:
+    resolution: {integrity: sha512-eee}
+
+  loose-envify@1.4.0:
+    resolution: {integrity: sha512-fff}
+    hasBin: true
+
+snapshots:
+
+  react-dom@16.0.0(react@16.0.0):
+    dependencies:
+      loose-envify: 1.4.0
+      react: 16.0.0
+
+  react@16.0.0:
+    dependencies:
+      loose-envify: 1.4.0
+
+  loose-envify@1.4.0: {}

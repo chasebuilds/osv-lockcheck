@@ -1,0 +1,36 @@
+# local OSV index and downloads (never committed)
+*.sqlite
+*.sqlite-journal
+*.db
+*.zip
+*.part
+.osv-cache/
+cache/
+
+# scan outputs
+out/
+reports/
+*.sarif
+report*.html
+!src/osv_lockcheck/report_template.html
+scan*.json
+
+# notes and handoffs
+notes/
+NOTES.md
+HANDOFF.md
+task_plan.md
+findings.md
+progress.md
+
+# python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
