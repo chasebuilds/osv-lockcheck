@@ -200,6 +200,10 @@ pytest -q
 
 Tests use only small hand-written lockfiles and OSV records, so they need no network. The comparator property tests use seeded random generation from the standard library. `scripts/agreement.py` is the one script that needs the network. It produced the table above.
 
+## Related projects
+
+- [sbom-diff](https://github.com/chasebuilds/sbom-diff): diffs CycloneDX and SPDX SBOMs between releases and checks license policy. Use osv-lockcheck for vulnerabilities, sbom-diff for what changed.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
