@@ -204,6 +204,7 @@ Tests use only small hand-written lockfiles and OSV records, so they need no net
 
 - [sbom-diff](https://github.com/chasebuilds/sbom-diff): diffs CycloneDX and SPDX SBOMs between releases and checks license policy. Use osv-lockcheck for vulnerabilities, sbom-diff for what changed.
 - [gha-lint](https://github.com/chasebuilds/gha-lint): offline GitHub Actions workflow security linter
+- [patch-sla](https://github.com/chasebuilds/patch-sla): vulnerability remediation SLA tracker
 
 ## License
 
